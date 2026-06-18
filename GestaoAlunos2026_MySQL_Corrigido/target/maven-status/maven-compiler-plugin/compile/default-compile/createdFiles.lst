@@ -1,0 +1,10 @@
+com\example\gestaoalunos2026\repository\AlunoRepository.class
+com\example\gestaoalunos2026\exceptions\ExceptionResponse.class
+com\example\gestaoalunos2026\GestaoAlunos2026Application.class
+com\example\gestaoalunos2026\exceptions\RequisicaoInvalidaException.class
+com\example\gestaoalunos2026\exceptions\AcessoNaoAutorizadoException.class
+com\example\gestaoalunos2026\model\Aluno.class
+com\example\gestaoalunos2026\services\AlunoService.class
+com\example\gestaoalunos2026\controller\AlunoController.class
+com\example\gestaoalunos2026\controller\TesteExcecoesController.class
+com\example\gestaoalunos2026\handle\CustomExceptionHandler.class

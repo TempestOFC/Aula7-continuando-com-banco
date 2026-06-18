@@ -1,0 +1,10 @@
+C:\Users\user\Downloads\GestaoAlunos2026_MySQL_Corrigido\src\main\java\com\example\gestaoalunos2026\controller\AlunoController.java
+C:\Users\user\Downloads\GestaoAlunos2026_MySQL_Corrigido\src\main\java\com\example\gestaoalunos2026\controller\TesteExcecoesController.java
+C:\Users\user\Downloads\GestaoAlunos2026_MySQL_Corrigido\src\main\java\com\example\gestaoalunos2026\exceptions\AcessoNaoAutorizadoException.java
+C:\Users\user\Downloads\GestaoAlunos2026_MySQL_Corrigido\src\main\java\com\example\gestaoalunos2026\exceptions\ExceptionResponse.java
+C:\Users\user\Downloads\GestaoAlunos2026_MySQL_Corrigido\src\main\java\com\example\gestaoalunos2026\exceptions\RequisicaoInvalidaException.java
+C:\Users\user\Downloads\GestaoAlunos2026_MySQL_Corrigido\src\main\java\com\example\gestaoalunos2026\GestaoAlunos2026Application.java
+C:\Users\user\Downloads\GestaoAlunos2026_MySQL_Corrigido\src\main\java\com\example\gestaoalunos2026\handle\CustomExceptionHandler.java
+C:\Users\user\Downloads\GestaoAlunos2026_MySQL_Corrigido\src\main\java\com\example\gestaoalunos2026\model\Aluno.java
+C:\Users\user\Downloads\GestaoAlunos2026_MySQL_Corrigido\src\main\java\com\example\gestaoalunos2026\repository\AlunoRepository.java
+C:\Users\user\Downloads\GestaoAlunos2026_MySQL_Corrigido\src\main\java\com\example\gestaoalunos2026\services\AlunoService.java
